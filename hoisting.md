@@ -48,7 +48,7 @@ Ok, now macros. With the `genvar` macro defined as:
 
     (function(x) {
       log(x)    // "foo"
-      genvar()  // logs 42
+      genvar()  // 42
       log(x)    // "foo"
       var x = 42
       log(x)    // 42
