@@ -1,5 +1,7 @@
 # var hoisting
 
+(note: some of this is already outdated, will revise)
+
 ## revised hygiene algorithm for var
 
     expand =
