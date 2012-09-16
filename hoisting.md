@@ -1,5 +1,193 @@
 # var hoisting
 
+## revised hygiene algorithm for var
+
+    expand =
+      // function definition case. for simplicity assume 
+      // single param and single var in function body
+      case (fn, param, body) =>
+        // create a new name
+        newName = fresh()
+
+        // rename the param
+        newArg = rename(param, param, newName)
+
+        // rename the the param in the body
+        renamedBody = rename(body, param, newName)
+
+        // (1) push a dummy rename into the body
+        // (this marks the point in the rename stack where any var
+        // renames should go)
+        dummyName = fresh()
+        renamedBody = push_dummy_rename(renamedBody, dummyName)
+
+        // expand the body
+        expandedBody = expand(renamedBody)
+
+
+        // (2) get the var from the expanded body. 
+        //     getVar does not enter nested function bodies
+        varArg = getVar(expandedBody)
+
+        // (3) to deal with hoisting only rename the body with 
+        //     the var if var is not resolve equal to the function 
+        //     parameter
+        if (resolve(varArg) !== resolve(param))
+          // (4) replace the dummy reanme we generated earlier
+          //     with the var rename
+          var newRename = fresh();
+          varArg = swap_dummy_rename(varArg, varArg, newRename, dummyName)
+          renamedExpandedBody = swap_dummy_rename(expandedBody, varArg, newRename, dummyName)
+
+        return (fn, newArg, renamedExpandedBody)
+
+
+This assumes that macro definitions always come first in the function body. If we want to mix macro definitions and var statements like:
+
+    function() {
+      var x = m(42)
+      macro m ($x) => { ... }
+    }
+
+we would need `local-expand`. But I'm not sure we can do that and still find all the var bindings since I think the `getVar` function will break because we can't find the end of a `var` statement in the presence of unknown macros.
+
+## examples
+
+    function(x) {
+      log(x);
+      var x = 42;
+    }
+
+Every `x` is the same after renaming.
+
+    var y = "foo"
+    function(x) {
+      log(y);
+      var y = 42;
+    }
+
+Will log `undefined` since the `y` inside the function is renamed separate from the external `y`.
+
+    macro m () => { var x = "foo" }
+    function(x) {
+      log(x)
+      m()
+    }
+
+The `x` introduced by `m` will have different rename than the param `x` so the function will log its parameter. (note that marks don't come into play here).
+
+    macro m ($x) => { var $x = "foo" }
+    var y = 42;
+    function(x) {
+
+      log(x)
+      m(x)
+      log(x)
+
+      log(y)
+      m(y)
+      log(y)
+    }
+
+Since the identifier is provided to the macro, the marks/renames are consistant. So, the first log of `x` prints the parameter and the second log prints "foo". The first log of `y` prints `undefined` and the second log prints "foo".
+
+If the macro definition is in a function body:
+
+    function(x) {
+      macro m () => { var x = "foo" }
+      log(x)
+      m()
+      log(x)
+    }
+
+The mark on the `var x` is ignored since it comes last (after all renamings have already been applied). So after `m` is expanded the introduced `var x` is resolve equal to the param `x`. Which means that no additional renaming takes place: `var x = "foo"` behaves like a redeclaration of the param and the second log of `x` prints "foo".
+
+So...it's a bit subtle.
+ 
+If we don't introduce a var binding in a macro def:
+
+    function(x) {
+      macro m () => { x = "foo" }
+      log(x)
+      m()
+      log(x)
+    }
+
+Again the mark is ignored (since it comes after all renamings) and the second log is "foo".
+
+    function(x) {
+      macro m ($e:expr) => { $e }
+      m(var x = 42) 
+    }
+
+This is fine, renames match up. No marks.
+
+From Flatt 2012 (manual renames applied as _#, everything was `x`):
+
+    function foo(x_1) {
+      macro n ($x) => { var x_1 = $x + x_1 }
+      macro n' ($x) => { function(x_1) { return $x + x_1 } }
+
+      n (1)
+      -> var x_1 = 1 + x_1
+      n (x_1)
+      -> var x_1 = x_1 + x_1
+
+      n' (1)
+      -> function(x_2) { return 1 + x_2; }
+      n' (x_1)
+      -> function(x_2) { return x_1 + x_2; }
+    }
+
+Compare with no param in the outer function:
+
+    var x = 42;
+    function foo() {
+      macro n ($x) => { var x = $x + x }
+      macro n' ($x) => { function(x) { return $x + x } }
+
+      n (1)
+      -> var x_1 = 1 + x_1
+      n (x)
+      -> var x_1 = x + x_1
+
+      n' (1)
+      -> function(x_1) { return 1 + x_1; }
+      n' (x)
+      -> function(x_1) { return x + x_1; }
+    }
+
+With nested functions:
+
+    function() {
+      function foo(x) {
+        return x;
+      }
+      var x = 2;
+    }
+
+This is where the dummy rename is critical. The `x` inside `foo` is given a dummy rename and when `foo` is expanded the param `x` rename is pushed on top. When we go back to swap the dummy rename with the `var x` rename, the var rename is placed below the param rename.
+
+Do macro definitions complicate this at all?
+
+    function() {
+      macro m () => { x = 2 }
+      var x = 2;
+    }
+
+Should be fine.
+
+## musings (old, just for reference)
+
+
+    function() {
+      var x = 42;
+      function() {
+        log(x)
+        var x = "foo"
+      }
+    }
+
 var bindings must be renamed to maintain hygiene but hoisting complicates this a bit. Some examples:
 
 Just a normal hoisted var (no macros).
