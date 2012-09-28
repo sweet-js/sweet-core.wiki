@@ -1,5 +1,6 @@
 ## overview
 
+  - documentation at http://sweetjs.org
   - collection of [[example macros]]
 
 ## design
