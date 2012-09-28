@@ -1,4 +1,8 @@
-Welcome to the sweet-js wiki!
+## overview
+
+  - collection of [[example macros]]
+
+## design
 
 Couple of pages on the design.
 
