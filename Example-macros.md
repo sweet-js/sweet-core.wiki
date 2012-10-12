@@ -2,3 +2,4 @@ Links to some example macros. If you've written a cool macro and want to share p
 
 * [haskell style do-notation](https://gist.github.com/3831514)
 * [fragment of scheme](https://gist.github.com/3854258)
+* [var destructuring](https://gist.github.com/3881008)
