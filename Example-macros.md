@@ -4,3 +4,4 @@ Links to some example macros. If you've written a cool macro and want to share p
 * [fragment of scheme](https://gist.github.com/3854258)
 * [var destructuring](https://gist.github.com/3881008)
 * [parameter annotations](https://gist.github.com/3902112)
+* [coffeescript's `do` syntax](https://gist.github.com/4013740)
