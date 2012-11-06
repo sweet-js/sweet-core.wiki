@@ -5,3 +5,4 @@ Links to some example macros. If you've written a cool macro and want to share p
 * [var destructuring](https://gist.github.com/3881008)
 * [parameter annotations](https://gist.github.com/3902112)
 * [coffeescript's `do` syntax](https://gist.github.com/4013740)
+* [chained comparisons](https://gist.github.com/4027626)
