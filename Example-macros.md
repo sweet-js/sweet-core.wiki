@@ -7,4 +7,5 @@ Links to some example macros. If you've written a cool macro and want to share p
 * [coffeescript's `do` syntax](https://gist.github.com/4013740)
 * [chained comparisons](https://gist.github.com/4027626)
 * [rudimentary enum](https://gist.github.com/4065056)
+* [y-combinator](https://gist.github.com/4133116)
 * [repo with lots of examples](https://github.com/fabriceleal/SweetJsTests)
