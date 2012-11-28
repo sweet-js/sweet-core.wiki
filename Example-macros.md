@@ -9,3 +9,4 @@ Links to some example macros. If you've written a cool macro and want to share p
 * [rudimentary enum](https://gist.github.com/4065056)
 * [y-combinator](https://gist.github.com/4133116)
 * [repo with lots of examples](https://github.com/fabriceleal/SweetJsTests)
+* [null checking](https://gist.github.com/4165526)
