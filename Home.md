@@ -18,4 +18,4 @@ Checkout the [straightforward](https://github.com/mozilla/sweet.js/issues?labels
 
 If you're brave, the main expansion algorithm is in [expander.js](https://github.com/mozilla/sweet.js/blob/master/src/expander.js).
 
-If you want to learn about macro theory, checkout the [[macro resource]] page.
+If you want to learn about macro theory, checkout the [[macro resources]] page.
