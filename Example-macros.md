@@ -12,3 +12,5 @@ Links to some example macros. If you've written a cool macro and want to share p
 * [null checking](https://gist.github.com/4165526)
 * [hygienic destructuring using the coffeescript-style `$do` macro](https://gist.github.com/4554165)
 * [contracts](https://github.com/oleiman/sweet-contracts)
+* [case matching](https://gist.github.com/disnet/6024833)
+* [cond (better switch)](https://gist.github.com/disnet/6024991)
