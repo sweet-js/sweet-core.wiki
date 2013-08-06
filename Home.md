@@ -9,6 +9,7 @@ Couple of pages on the design.
 
   - [[design]]
   - [[expander design]]
+  - [[primitive operations]]
 
 ## contributing
 
