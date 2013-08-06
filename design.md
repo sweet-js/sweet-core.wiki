@@ -1,5 +1,3 @@
-# Preliminary Design
-
 ## Reading
 
 To do macros we need to `read`. To `read` we need to match delimiters
