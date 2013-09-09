@@ -8,6 +8,7 @@
 Couple of pages on the design.
 
   - [[design]]
+  - [[Syntax Case]]
   - [[expander design]]
   - [[primitive operations]]
 
