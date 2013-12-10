@@ -1,18 +1,24 @@
-## overview
+## Overview
 
-  - documentation at http://sweetjs.org
-  - collection of [[example macros]]
+- Main documentation is at http://sweetjs.org.
+- Collection of [[example macros]].
 
-## design
+## Using
 
-Couple of pages on the design.
+- [Modularizing your macros][modules].
+- [Using node][node-loader] to load sweet.js files.
+- Using [[source maps]] with sweet.js.
 
-  - [[design]]
-  - [[Syntax Case]]
-  - [[expander design]]
-  - [[primitive operations]]
+## Design
 
-## contributing
+Couple of pages on the design. Mostly outdated now, for historical interest only.
+
+- [Main design overview][design].
+- [Case macros design][Syntax Case].
+- [Expander design][expander design].
+- [Primitive operations][primitive operations].
+
+## Contributing
 
 Writing macros and reporting issues is always appreciated.
 
