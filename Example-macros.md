@@ -14,3 +14,4 @@ Links to some example macros. If you've written a cool macro and want to share p
 * [contracts](https://github.com/oleiman/sweet-contracts)
 * [case matching](https://gist.github.com/disnet/6024833)
 * [cond (better switch)](https://gist.github.com/disnet/6024991)
+* [randomly disappearing code](https://gist.github.com/Nami-Doc/95e8334830aced6d1e52)
