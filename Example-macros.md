@@ -18,3 +18,4 @@ Note that these gists aren't necessarily kept up to date and might not work with
 * [cond (better switch)](https://gist.github.com/disnet/6024991)
 * [randomly disappearing code](https://gist.github.com/Nami-Doc/95e8334830aced6d1e52)
 * [shorthand function syntax, inspired by clojure's shorthand function macro](https://github.com/benjreinhart/lambda-jam)
+* [arrow functions](https://gist.github.com/btd/8663940)
