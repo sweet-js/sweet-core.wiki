@@ -19,3 +19,4 @@ Note that these gists aren't necessarily kept up to date and might not work with
 * [randomly disappearing code](https://gist.github.com/Nami-Doc/95e8334830aced6d1e52)
 * [shorthand function syntax, inspired by clojure's shorthand function macro](https://github.com/benjreinhart/lambda-jam)
 * [arrow functions](https://gist.github.com/btd/8663940)
+* [for loops with `for(x <- items)` and `for(x, i <- items)` syntax](https://gist.github.com/ayosec/8794795)
