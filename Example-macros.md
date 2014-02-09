@@ -20,3 +20,4 @@ Note that these gists aren't necessarily kept up to date and might not work with
 * [shorthand function syntax, inspired by clojure's shorthand function macro](https://github.com/benjreinhart/lambda-jam)
 * [arrow functions](https://gist.github.com/btd/8663940)
 * [for loops with `for(x <- items)` and `for(x, i <- items)` syntax](https://gist.github.com/ayosec/8794795)
+* [high-resolution timing macro for Node.js](https://gist.github.com/raysohn/8892286)
