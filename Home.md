@@ -2,6 +2,7 @@
 
 - Main documentation is at http://sweetjs.org.
 - Collection of [[example macros]].
+- [[FAQ]]
 
 ## Using
 
