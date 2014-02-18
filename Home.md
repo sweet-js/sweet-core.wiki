@@ -10,6 +10,11 @@
 - [Using node](https://github.com/mozilla/sweet.js/wiki/node-loader) to load sweet.js files.
 - Using [[source maps]] with sweet.js.
 
+## Documentation
+
+- [[Patterns]]
+- [[Case Macro API|case-api]]
+
 ## Design
 
 Couple of pages on the design. Mostly outdated now, for historical interest only.
