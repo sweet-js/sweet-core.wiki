@@ -33,6 +33,6 @@ Custom operators are sweet.
 | `!==`| 9| left
 | `&`| 8| left
 | `^`| 7| left
-| `|`| 6| left
+| <code>&#124;</code>| 6| left
 | `&&`| 5| left
-| `||`|4| left
+| <code>&#124;&#124;</code>|4| left
