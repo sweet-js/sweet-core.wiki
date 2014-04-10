@@ -1,5 +1,7 @@
 Custom operators are sweet.
 
+## Operator Precedence
+
 Unary Operators:
 
 | Operator   | Precedence |
