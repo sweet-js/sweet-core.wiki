@@ -14,6 +14,7 @@
 
 - [[Patterns]]
 - [[Case Macro API|case-api]]
+- [[Custom Operators|custom-operators]]
 
 ## Design
 
