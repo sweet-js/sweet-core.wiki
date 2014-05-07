@@ -1,0 +1,1 @@
+To generate source maps you can pass the `--sourcemap` flag to `sjs`.
