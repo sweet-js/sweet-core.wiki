@@ -25,3 +25,4 @@ Note that these gists aren't necessarily kept up to date and might not work with
 * [CSP-style tasks and channels](https://github.com/srikumarks/cspjs)
 * [various sugars for the Meteor framework](https://gist.github.com/michaelstephendavies/983790a7ecd49a29981f)
 * [compile-time toString](https://gist.github.com/natefaubion/74e4d6d1440d9baa5c05)
+* [sweetreaction](https://github.com/myfreeweb/sweetreaction) macros for the React library
