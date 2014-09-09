@@ -28,4 +28,3 @@ Note that these gists aren't necessarily kept up to date and might not work with
 * [compile-time toString](https://gist.github.com/natefaubion/74e4d6d1440d9baa5c05)
 * [sweetreaction](https://github.com/myfreeweb/sweetreaction) macros for the React library
 * [tail call 'optimization'](https://gist.github.com/J-Chaniotis/4d4f516de7bd0acd38a8)
-* [DOM templates](https://gist.github.com/michaelstephendavies/621300f3ef4d7d15c876)
