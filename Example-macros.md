@@ -5,7 +5,7 @@ Note that these gists aren't necessarily kept up to date and might not work with
 * [C-style assert() function](https://gist.github.com/TooTallNate/baa25c0a58b7bd181bab)
 * [haskell style do-notation](https://gist.github.com/3831514) (update for v0.3.x [here](https://gist.github.com/Nami-Doc/8230304))
 * [fragment of scheme](https://gist.github.com/3854258) (update for v0.3.x [here](https://gist.github.com/Nami-Doc/8230315))
-* [var destructuring](https://gist.github.com/aaditmshah/7065183)
+* [var destructuring](https://gist.github.com/grncdr/4554165)
 * [parameter annotations](https://gist.github.com/3902112) (update for v0.3.x [here](https://gist.github.com/ozten/8fa2f35d400e38b528dd))
 * [coffeescript's `do` syntax](https://gist.github.com/4013740) (update for v0.3.x [here](https://gist.github.com/Nami-Doc/8230362))
 * [chained comparisons](https://gist.github.com/4027626) (update for v0.3.x [here](https://gist.github.com/ozten/c9330efe9ee16ce4da3c))
