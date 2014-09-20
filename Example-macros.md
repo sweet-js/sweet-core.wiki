@@ -11,7 +11,7 @@ Note that these gists aren't necessarily kept up to date and might not work with
 * [chained comparisons](https://gist.github.com/4027626) (update for v0.3.x [here](https://gist.github.com/ozten/c9330efe9ee16ce4da3c))
 * [rudimentary enum](https://gist.github.com/4065056) (update for v0.3.x [here](https://gist.github.com/Nami-Doc/8230455))
 * [y-combinator](https://gist.github.com/4133116) (update for v0.3.x [here](https://gist.github.com/Nami-Doc/8230476))
-* [repo with lots of examples](https://github.com/fabriceleal/SweetJsTests)
+* [repo with lots of examples](https://github.com/fabriceleal/SweetJsTests) (updated for v0.3.x)
 * [null checking](https://gist.github.com/4165526) (update for v0.3.x [here](https://gist.github.com/Nami-Doc/8230494))
 * [hygienic destructuring using the coffeescript-style `$do` macro](https://gist.github.com/4554165) (update for v0.3.x [here](https://gist.github.com/Nami-Doc/8230514))
 * [contracts](https://github.com/oleiman/sweet-contracts)
