@@ -20,7 +20,8 @@
 
 Couple of pages on the design. Mostly outdated now, for historical interest only.
 
-- Main [[design]] overview.
+- [[High level design overview]] for sweet.js
+- Main reader [[design]] overview.
 - [Case macros design](https://github.com/mozilla/sweet.js/wiki/Syntax-Case).
 - [[expander design]].
 - [[primitive operations]].
