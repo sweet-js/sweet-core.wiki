@@ -29,4 +29,4 @@ Note that these gists aren't necessarily kept up to date and might not work with
 * [sweetreaction](https://github.com/myfreeweb/sweetreaction) macros for the React library
 * [tail call 'optimization'](https://gist.github.com/J-Chaniotis/4d4f516de7bd0acd38a8)
 * [JSHint-clean array/object iterators & array comprehensions](https://gist.github.com/09d7fb45cd510f37b70f)
-* [constexpr - evaluate expressions at compile time](https://gist.github.com/natefaubion/f4be4c8531ef45de87b4)
+* [constexpr](https://gist.github.com/natefaubion/f4be4c8531ef45de87b4) - evaluate expressions at compile time
