@@ -14,6 +14,7 @@ Note that these gists aren't necessarily kept up to date and might not work with
 * [fragment of scheme](https://gist.github.com/3854258)
 * [parameter annotations](https://gist.github.com/ozten/8fa2f35d400e38b528dd)
 * [coffeescript's `do` syntax](https://gist.github.com/4013740)
+* [coffeescript's `@` syntax](https://gist.github.com/mateuspv/45bfb3e10a84e34b0074)
 * [chained comparisons](https://gist.github.com/ozten/c9330efe9ee16ce4da3c)
 * [rudimentary enum](https://gist.github.com/4065056)
 * [y-combinator](https://gist.github.com/4133116)
