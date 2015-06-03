@@ -34,6 +34,7 @@ Note that these gists aren't necessarily kept up to date and might not work with
 * [`nin` ("not in") operator](https://gist.github.com/jugglinmike/8551293)
 * [argument threading operator](https://gist.github.com/natefaubion/c70704618bb618cc636c)
 * [function composition](https://gist.github.com/metaraine/fae4f7d3496c92714c23)
+* [clojure style arity function](https://gist.github.com/jcouyang/70432287bb4996bfe65c)
 
 ## <0.3.0
 * [parameter annotations](https://gist.github.com/3902112)
