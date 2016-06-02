@@ -1,5 +1,7 @@
 # Modules
 
+**Note**: This doc on modules is obsolete. Please see [Sweet Modules](http://sweetjs.org/doc/1.0/tutorial.html#_sweet_modules)
+
 ## Using modules
 
 At the moment sweet.js supports a primitive form of module support with the `--module` flag.
