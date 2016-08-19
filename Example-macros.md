@@ -1,3 +1,5 @@
+# NOTE: All of these examples are currently **very** out of date. The [SweetJs website](http://sweetjs.org/) has up-to-date reference material and tutorials.
+
 Links to some example macros. If you've written a cool macro and want to share please add!
 
 Note that these gists aren't necessarily kept up to date and might not work with the current version of sweet.js.
