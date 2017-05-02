@@ -75,7 +75,7 @@ disambiguate. Algorithm:
                 return false
         else if tok-1 is one of "debugger" "break" "continue" "throw"
             parse error
-        else if tok-1 is one of "in" "case" "delete"
+        else if tok-1 is one of "in" "case"
             // ... in {...}
             return false
         else                                    
